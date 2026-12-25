@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "通知提醒",
+    "description": "会话需要回答问题、需要授权、/plan 计划等待审批、或在后台完成时，弹出 Windows 通知并播放对应音效；点击通知直接跳转到该会话。",
+    "detail": "docs/DETAIL.md"
+  }
+}

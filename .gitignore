@@ -1,0 +1,14 @@
+# DSH plugin runtime state (written by the Host while the plugin is installed)
+config.json
+jump.json
+
+# Node / tooling
+node_modules/
+*.log
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

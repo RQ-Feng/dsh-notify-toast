@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Toast reminders",
+    "description": "Raises a Windows toast and plays a sound when a Session asks a question, needs approval, has a /plan ready for review, or finishes in the background. Click the toast to open that Session.",
+    "detail": "docs/DETAIL.md"
+  }
+}
